@@ -1,6 +1,6 @@
 # 13 — Sovereignty and nationality: three separate acts; the "original nationality" label
 
-Recorded 2026-11-28 at the owner's request. Read with 05 (Basis 2) and 02 (weak point 4).
+Recorded 2026-11-28. Read with 05 (Basis 2) and 02 (weak point 4).
 
 ## Three acts, not one
 The renunciation of sovereignty and the withdrawal of nationality were three different acts by different organs. None of them is "an imperial edict renouncing the nationality of the Taiwanese".
@@ -19,8 +19,8 @@ Consequence: the only act that actually withdrew nationality is an administrativ
 - Do not argue "nationality is a contract": in international law nationality is a status conferred by a State under its own law [verify: Nottebohm 1955; 1930 Hague Convention Art. 1 — not in `sources/`]. Argue instead: acquired with an option (1895, P98), lost without option, without statute, resulting in statelessness or an occupant-imposed nationality = arbitrary deprivation (UDHR Art. 15(2), P42).
 - The basis for a new State is self-determination (UNGA 2625, P55; Chagos para. 160, P73), not the renunciation as such; the renunciation without a recipient only leaves the status open.
 
-## The owner's position: "nationality under the Meiji Constitution" (2026-11-28)
-The owner's reasoning: the inhabitants' nationality arose under Meiji-era law; the popular-sovereignty Constitution took effect the day after the Alien Registration Ordinance and in fact reached only the four main islands; it provided no conversion of the inhabitants' nationality; no future conversion to the nationality of the State of Japan is to be expected. Therefore, if the original nationality continues, it can only be the Meiji-era one.
+## The "nationality under the Meiji Constitution" position (recorded 2026-11-28)
+The reasoning: the inhabitants' nationality arose under Meiji-era law; the popular-sovereignty Constitution took effect the day after the Alien Registration Ordinance and in fact reached only the four main islands; it provided no conversion of the inhabitants' nationality; no future conversion to the nationality of the State of Japan is to be expected. Therefore, if the original nationality continues, it can only be the Meiji-era one.
 
 What the record supports (inference from the texts, no court has held this):
 - The inhabitants' nationality rests on the Nationality Law of 1899 (Law No. 66), extended to Taiwan by Imperial Ordinance No. 289 of 1899 (P27). That was the law in force in the territory on the critical date, 2 Sep 1945.
@@ -35,7 +35,7 @@ Limits (state them):
 
 Usage rule: write "original nationality (as held on 2 Sep 1945 under the 1899 Nationality Law as extended to Taiwan)". Avoid "nationality of the Empire of Japan" as if it were distinct from Japanese nationality; it invites the "Empire still exists" dead end (02, 09). The claim is for status and the option — never for restoration of Japanese nationality or any Japanese title to the territory.
 
-## Chinese terms (owner's ruling, 2026-11-28)
+## Chinese terms (adopted 2026-11-28)
 | Setting | Term |
 |---|---|
 | Internal use, publicity (videos included), speech | 原大日本國籍臺灣住民 |
