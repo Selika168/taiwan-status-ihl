@@ -30,7 +30,7 @@ What the record supports (inference from the texts, no court has held this):
 
 Limits (state them):
 - Nationality is a bond to a State, not to a constitution. The Empire and the State of Japan are one State (02); there is no second State to which a separate "imperial nationality" could attach. On Japan's own case law the inhabitants remained Japanese nationals until 28 Apr 1952 (P53) — that is, nationals of the State under the 1947 Constitution for five years.
-- The Constitution of Japan contains no territorial clause [verify against P102]; the four-islands limit comes from Potsdam para. 8 and the occupation, and Taiwan remained Japanese territory de jure until 28 Apr 1952 (Art. 2(b) "renounces" presupposes title).
+- The Constitution of Japan contains no territorial clause (P102: no article defines the territory); the four-islands limit comes from Potsdam para. 8 and the occupation, and Taiwan remained Japanese territory de jure until 28 Apr 1952 (Art. 2(b) "renounces" presupposes title).
 - If the label is pressed to mean a nationality whose State no longer exists, the legal result is statelessness — branch (b) above, which still yields protected-person status.
 
 Usage rule: write "original nationality (as held on 2 Sep 1945 under the 1899 Nationality Law as extended to Taiwan)". Avoid "nationality of the Empire of Japan" as if it were distinct from Japanese nationality; it invites the "Empire still exists" dead end (02, 09). The claim is for status and the option — never for restoration of Japanese nationality or any Japanese title to the territory.
