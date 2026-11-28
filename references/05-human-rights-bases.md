@@ -36,6 +36,7 @@ Japan, invoking popular sovereignty, renounced Taiwan while excluding Taiwanese 
 - **Elections:** no court or treaty body has held that voting under occupation forfeits protected status; self-determination ends in a vote. Do not advise abstention as a legal strategy; advise a written, signed reservation that participation in elections, use of documents, taxes and military service arise from necessity or compulsion, do not express allegiance and waive no GC IV or nationality-option claim — it also records non-acquiescence against prescription.
 
 ## Basis 2 — Nationality and human-rights law
+- The three acts (1947 ordinance, SFPT, 1952 circular) and the "original nationality" formulation: see `13-nationality-acts.md`.
 - UDHR Art. 15 (P42); ICCPR Arts. 2, 24(3), 26 (P16); ICERD Art. 5(d)(iii); A/RES/55/153 annex Arts. 4, 5, 11, 16 (P59) as evidence of the standard (not retroactive).
 - Const. of Japan Art. 10; Iwasawa (1998) [verify].
 - Protected-person status by substance: Tadić (P72) para. 166 "substantial relations more than formal bonds"; para. 168 a later Citizenship Act does not alter; para. 169 "even if … the perpetrators and the victims were to be regarded as possessing the same nationality, Article 4 would still be applicable." Caveat: substance cuts both ways (present-day allegiance).
