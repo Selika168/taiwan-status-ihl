@@ -41,6 +41,10 @@ Usage rule: write "original nationality (as held on 2 Sep 1945 under the 1899 Na
 | Internal use, publicity (videos included), speech | 原大日本國籍臺灣住民 |
 | Formal legal documents only: United Nations, International Court of Justice, Government of Japan, a Protecting Power, ICRC and the like | 原日本國籍臺灣住民（1945 年 9 月 2 日依施行於臺灣的 1899 年國籍法具有日本國籍者，及其後代） |
 
-- 「原」 marks a past status and makes no claim that the Empire still exists. 「臺灣住民」 names the people of the territory, not an ethnic group.
+Why the term is built this way (three reasons):
+1. 「原」 marks a past status. It makes no claim that the Empire still exists today, which removes the main risk of the term (the "Empire still exists" dead end, 02, 09).
+2. 「大日本」 tells the audience at once that the Meiji-Constitution period is meant, not today's State of Japan — the distinction the term exists to make.
+3. 「臺灣住民」 names the people of the territory, not an ethnic group, and so matches the holder of the right to self-determination.
+
 - Why the formal term drops 「大日本」: the 1899 Nationality Law says only 「日本人」 and 「日本ノ國籍」; 「大日本」 does not occur in it (P27). In formal texts the bracketed reference to the 1899 Law marks the Meiji period instead.
 - Write 「日治」, not 「日據」: Taiwan was ceded by treaty in 1895 (P98).
