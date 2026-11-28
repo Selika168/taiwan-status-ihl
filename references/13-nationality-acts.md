@@ -38,8 +38,8 @@ Usage rule: write "original nationality (as held on 2 Sep 1945 under the 1899 Na
 ## Chinese terms (owner's ruling, 2026-11-28)
 | Setting | Term |
 |---|---|
-| Internal use, publicity, speech | 原大日本國籍臺灣住民 |
-| Petitions, UN documents, letters to the Government of Japan | 原日本國籍臺灣住民（1945 年 9 月 2 日依施行於臺灣的 1899 年國籍法具有日本國籍者，及其後代） |
+| Internal use, publicity (videos included), speech | 原大日本國籍臺灣住民 |
+| Formal legal documents only: United Nations, International Court of Justice, Government of Japan, a Protecting Power, ICRC and the like | 原日本國籍臺灣住民（1945 年 9 月 2 日依施行於臺灣的 1899 年國籍法具有日本國籍者，及其後代） |
 
 - 「原」 marks a past status and makes no claim that the Empire still exists. 「臺灣住民」 names the people of the territory, not an ethnic group.
 - Why the formal term drops 「大日本」: the 1899 Nationality Law says only 「日本人」 and 「日本ノ國籍」; 「大日本」 does not occur in it (P27). In formal texts the bracketed reference to the 1899 Law marks the Meiji period instead.
